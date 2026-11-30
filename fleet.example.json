@@ -1,0 +1,1 @@
+[{"host":"cacti-prod","url":"https://cacti.example.com"},{"host":"cacti-staging","version":"1.2.31"},{"host":"cacti-local","local_dir":"/var/www/html/cacti"}]
